@@ -1,7 +1,7 @@
 {
   "product": "6201 Alloy Wire Rod - Dia 9.5 mm (HAC-1)",
   "source_page": "https://www.hindalco.com/businesses/aluminium/primary-aluminium/primary-metal-price",
-  "updated_at": "2026-12-03T17:15:03+00:00",
+  "updated_at": "2026-12-04T09:38:35+00:00",
   "prices": [
     {
       "effective_date": "2026-06-16",
@@ -506,6 +506,13 @@
       "display_date": "3 Dec 2026",
       "price_per_mt": 330000,
       "source_url": "https://www.hindalco.com/Upload/PDF/primary-ready-reckoner-03-december-2026.pdf"
+    },
+    {
+      "effective_date": "2026-12-04",
+      "short_date": "4 Dec",
+      "display_date": "4 Dec 2026",
+      "price_per_mt": 324750,
+      "source_url": "https://www.hindalco.com/Upload/PDF/primary-ready-reckoner-04-december-2026.pdf"
     }
   ]
 }
